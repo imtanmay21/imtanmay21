@@ -23,3 +23,17 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 <img src="./assets/pixel-terminal.png" width="16" height="16" alt=""> Exploring new technologies and seeing what I can build with them.<br>
 <img src="./assets/pixel-magnifier.png" width="16" height="16" alt=""> Digging deeper into the fundamentals so I understand why things work.<br>
 <img src="./assets/pixel-sparkle.png" width="16" height="16" alt=""> Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
+
+## What I’ve worked with
+
+I’ve worked on AI agent chats with persistent memory, call-clipping pipelines, and test environments where agents can reproduce bugs and verify fixes.
+
+| Area | Tools and technologies |
+| --- | --- |
+| Languages | Python, Java, TypeScript, JavaScript, SQL |
+| AI & workflows | LLM and CRM integrations, Temporal, FFmpeg, Linear |
+| Web & mobile | React, Next.js, React Native, Redux |
+| Backend & APIs | Node.js, Express.js, Flask, GraphQL, Apollo, Sequelize, Stripe webhooks |
+| Cloud | AWS (EC2, S3, Lambda, Amplify, CloudFront, QuickSight, SES), GCP, Firebase |
+| Data | PostgreSQL, MySQL, ClickHouse, Redis, DynamoDB, Kafka, PySpark |
+| Testing, CI & observability | Jest, CircleCI, Sentry, Grafana, Datadog |
