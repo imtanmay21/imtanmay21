@@ -5,6 +5,12 @@
   </picture>
 </h1>
 
+<p align="center">
+  <a href="./assets/Tanmay-Mandal-CV.pdf"><img src="./assets/pixel-button-cv.png" width="92" height="38" alt="View CV (PDF)"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/tanmay-mandal-7614901b4/"><img src="./assets/pixel-button-linkedin.png" width="138" height="38" alt="LinkedIn"></a>
+</p>
+
 ## Automating the boring stuff
 
 I’m building automations to make life easier. The laptop and I disagree on what counts as an emergency.
@@ -28,12 +34,17 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 
 I’ve worked on AI agent chats with persistent memory, call-clipping pipelines, and test environments where agents can reproduce bugs and verify fixes.
 
-| Area | Tools and technologies |
-| --- | --- |
-| Languages | Python, Java, TypeScript, JavaScript, SQL |
-| AI & workflows | LLM and CRM integrations, Temporal, FFmpeg, Linear |
-| Web & mobile | React, Next.js, React Native, Redux |
-| Backend & APIs | Node.js, Express.js, Flask, GraphQL, Apollo, Sequelize, Stripe webhooks |
-| Cloud | AWS (EC2, S3, Lambda, Amplify, CloudFront, QuickSight, SES), GCP, Firebase |
-| Data | PostgreSQL, MySQL, ClickHouse, Redis, DynamoDB, Kafka, PySpark |
-| Testing, CI & observability | Jest, CircleCI, Sentry, Grafana, Datadog |
+<img src="./assets/pixel-stack-map.png" width="854" alt="Pixel word map of my tool stack. AWS, LLM integrations, PostgreSQL, and React are the largest labels.">
+
+<details>
+<summary>Tools and technologies as text</summary>
+
+**Languages** · Python, Java, TypeScript, JavaScript, SQL<br>
+**AI & workflows** · LLM and CRM integrations, Temporal, FFmpeg, Linear<br>
+**Web & mobile** · React, Next.js, React Native, Redux<br>
+**Backend & APIs** · Node.js, Express.js, Flask, GraphQL, Apollo, Sequelize, Stripe webhooks<br>
+**Cloud** · AWS (EC2, S3, Lambda, Amplify, CloudFront, QuickSight, SES), GCP, Firebase<br>
+**Data** · PostgreSQL, MySQL, ClickHouse, Redis, DynamoDB, Kafka, PySpark<br>
+**Testing, CI & observability** · Jest, CircleCI, Sentry, Grafana, Datadog
+
+</details>
