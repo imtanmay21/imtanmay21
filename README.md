@@ -5,13 +5,13 @@
   </picture>
 </h1>
 
-## AGI is here\*
+## Automating the boring stuff
 
-\* **Artificial General Intelligence**. My linter calls it **Another Generated Import**.
+I’m building automations to make life easier. The laptop and I disagree on what counts as an emergency.
 
-> I asked AI for a one-line fix. It changed 14 files.
+> `Handle the repetitive stuff. If I fall asleep, poke me only if CI is red.`
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rainy-coding.png">
-  <img src="./assets/rainy-coding.gif" width="480" alt="Pixel-art Tanmay coding in a hoodie and slacks beside a rain-streaked apartment window.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sleepy-agent.png">
+  <img src="./assets/sleepy-agent.gif" width="480" alt="Pixel-art Tanmay nods off at a laptop on a rainy night. A confused little AI dot floats out and pokes him awake.">
 </picture>
