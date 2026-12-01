@@ -48,3 +48,11 @@ I’ve worked on AI agent chats with persistent memory, call-clipping pipelines,
 **Testing, CI & observability** · Jest, CircleCI, Sentry, Grafana, Datadog
 
 </details>
+
+## Let’s build something cool
+
+Got an idea for a useful automation, a tiny game, or something else we could build together? I’d love to hear it.
+
+<a href="https://www.linkedin.com/in/tanmay-mandal-7614901b4/"><img src="./assets/pixel-button-linkedin.png" width="138" height="38" alt="Say hi on LinkedIn"></a>
+
+**Thanks for visiting!**
