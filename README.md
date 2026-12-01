@@ -18,8 +18,8 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 
 ## What I’m building and learning
 
-- <img src="./assets/pixel-bolt.png" width="16" height="16" alt=""> Building automations for the little things I do every day.
-- <img src="./assets/pixel-gamepad.png" width="16" height="16" alt=""> Getting ready to make indie games. Making my own games has always been a dream.
-- <img src="./assets/pixel-terminal.png" width="16" height="16" alt=""> Exploring new technologies and seeing what I can build with them.
-- <img src="./assets/pixel-magnifier.png" width="16" height="16" alt=""> Digging deeper into the fundamentals so I understand why things work.
-- <img src="./assets/pixel-sparkle.png" width="16" height="16" alt=""> Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
+<img src="./assets/pixel-bolt.png" width="16" height="16" alt=""> Building automations for the little things I do every day.<br>
+<img src="./assets/pixel-gamepad.png" width="16" height="16" alt=""> Getting ready to make indie games. Making my own games has always been a dream.<br>
+<img src="./assets/pixel-terminal.png" width="16" height="16" alt=""> Exploring new technologies and seeing what I can build with them.<br>
+<img src="./assets/pixel-magnifier.png" width="16" height="16" alt=""> Digging deeper into the fundamentals so I understand why things work.<br>
+<img src="./assets/pixel-sparkle.png" width="16" height="16" alt=""> Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
