@@ -34,7 +34,7 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 
 I’ve worked on AI agent chats with persistent memory, call-clipping pipelines, and test environments where agents can reproduce bugs and verify fixes.
 
-<img src="./assets/pixel-stack-map.png" width="854" alt="Pixel word map of my tool stack. AWS, LLM integrations, PostgreSQL, and React are the largest labels.">
+<img src="./assets/pixel-stack-cloud.png" width="852" alt="Scattered word cloud of tools, with AWS, LLM integrations, PostgreSQL, and React among the largest chips.">
 
 <details>
 <summary>Tools and technologies as text</summary>
