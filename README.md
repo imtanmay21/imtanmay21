@@ -15,3 +15,11 @@ I’m building automations to make life easier. The laptop and I disagree on wha
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sleepy-agent.png">
   <img src="./assets/sleepy-agent.gif" width="480" alt="Pixel-art Tanmay nods off at a laptop on a rainy night. A confused little AI dot floats out and pokes him awake.">
 </picture>
+
+## What I’m building and learning
+
+- Building automations for the little things I do every day.
+- Getting ready to make indie games. Making my own games has always been a dream.
+- Exploring new technologies and seeing what I can build with them.
+- Digging deeper into the fundamentals so I understand why things work.
+- Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
