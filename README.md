@@ -18,8 +18,8 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 
 ## What I’m building and learning
 
-- Building automations for the little things I do every day.
-- Getting ready to make indie games. Making my own games has always been a dream.
+- <img src="./assets/pixel-bolt.png" width="16" height="16" alt=""> Building automations for the little things I do every day.
+- <img src="./assets/pixel-gamepad.png" width="16" height="16" alt=""> Getting ready to make indie games. Making my own games has always been a dream.
 - Exploring new technologies and seeing what I can build with them.
 - Digging deeper into the fundamentals so I understand why things work.
 - Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
