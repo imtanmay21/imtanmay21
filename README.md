@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tanmay-profile.png">
-    <img src="./assets/tanmay-profile-once.gif" width="800" alt="Hey, I’m Tanmay. Software Engineer, AI Engineer, Product Engineer, Frontend Engineer, Backend Engineer, DevOps Engineer. Engineer. That covers it.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tanmay-typing.png">
+    <img src="./assets/tanmay-typing-once.gif" width="720" alt="Hey, I’m Tanmay. Software Engineer, AI Engineer, Product Engineer, Frontend Engineer, Backend Engineer, DevOps Engineer. Engineer. That covers it.">
   </picture>
 </h1>
 
@@ -20,6 +20,6 @@ I’m building automations to make life easier. The laptop and I disagree on wha
 
 - <img src="./assets/pixel-bolt.png" width="16" height="16" alt=""> Building automations for the little things I do every day.
 - <img src="./assets/pixel-gamepad.png" width="16" height="16" alt=""> Getting ready to make indie games. Making my own games has always been a dream.
-- Exploring new technologies and seeing what I can build with them.
-- Digging deeper into the fundamentals so I understand why things work.
-- Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
+- <img src="./assets/pixel-terminal.png" width="16" height="16" alt=""> Exploring new technologies and seeing what I can build with them.
+- <img src="./assets/pixel-magnifier.png" width="16" height="16" alt=""> Digging deeper into the fundamentals so I understand why things work.
+- <img src="./assets/pixel-sparkle.png" width="16" height="16" alt=""> Loving this new era of AI. I can quickly prototype ideas that used to feel out of reach.
