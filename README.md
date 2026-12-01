@@ -7,10 +7,11 @@
 
 ## AGI is here\*
 
-\* **Artificial General Intelligence** if you’re watching the demo. **Another GitHub Issue** if you’re on call.
+\* **Artificial General Intelligence**. My linter calls it **Another Generated Import**.
 
-The world might end. I’m still shipping the patch.
+> I asked AI for a one-line fix. It changed 14 files.
 
-> The singularity will roll out to 5% of users first.
-
-> I’ll believe in AGI when it can reproduce a bug from “it broke again.”
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rainy-coding.png">
+  <img src="./assets/rainy-coding.gif" width="480" alt="Pixel-art Tanmay coding in a hoodie and slacks beside a rain-streaked apartment window.">
+</picture>
